@@ -1,0 +1,12 @@
+#BlueJ class context
+comment0.target=Company
+comment0.text=\r\n\ Die\ Klasse\ ist\ haupts\u00E4chlich\ der\ Betreiber\ von\ Fabriken,\ Superm\u00E4rkten\ und\ Wohnh\u00E4usern.\r\n\ Sp\u00E4ter\ sollte\ sie\ noch\ zu\ einem\ Geb\u00E4ude\ mit\ eigenen\ Angestellten\ ge\u00E4ndert\ werden.\r\n\ \r\n\ @author\ Sven\ Farwig\r\n\ @version\ 12.12.2017\r\n
+comment1.params=clock
+comment1.target=Company(Clock)
+comment2.params=
+comment2.target=void\ act()
+comment2.text=\r\n\ Hier\ wird\ erstmal\ nichts\ passieren.\r\n
+comment3.params=amount
+comment3.target=boolean\ pay(int)
+comment3.text=\r\n\ Es\ kann\ Geld\ gezahlt\ oder\ erhalten\ werden.\r\n
+numComments=4

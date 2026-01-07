@@ -1,0 +1,13 @@
+#BlueJ class context
+comment0.target=Buildings
+comment0.text=\r\n\ Write\ a\ description\ of\ class\ Buildings\ here.\r\n\ \r\n\ @author\ (your\ name)\ \r\n\ @version\ (a\ version\ number\ or\ a\ date)\r\n
+comment1.params=amount
+comment1.target=boolean\ pay(int)
+comment1.text=\r\n\ Das\ Geb\u00E4ude\ muss\ etwas\ zahlen\ und\ gibt\ die\ Aufgabe\ an\ den\ Besitzer\ weiter.\r\n
+comment2.params=
+comment2.target=boolean\ getFreeWorkplaces()
+comment2.text=\r\n\ Es\ wird\ \u00FCberpr\u00FCft,\ ob\ es\ noch\ freie\ Arbeitspl\u00E4tze\ in\ diesem\ Geb\u00E4ude\ gibt.\r\n
+comment3.params=applier
+comment3.target=boolean\ apply(Human)
+comment3.text=\r\n\ Ein\ Bewerber\ wird\ angenommen\ oder\ abgelehnt.\r\n
+numComments=4

@@ -1,0 +1,43 @@
+#BlueJ class context
+comment0.target=Human
+comment0.text=\r\n\ Der\ Mensch\ kann\ sich\ innerhalb\ der\ Stadt\ bewegen.\r\n\ Er\ arbeitet,\ verdient\ Geld,\ bewohnt\ H\u00E4user,\ etc.\r\n\ Sp\u00E4ter\ sollte\ er\ noch\ Geb\u00E4ude\ bauen\ oder\ kaufen\ k\u00F6nnen,\ \r\n\ die\ Grundz\u00FCge\ daf\u00FCr\ sind\ schon\ in\ anderen\ Klassen\ implementiert.\r\n\ \r\n\ @author\ Sven\ Farwig\ \r\n\ @version\ 12.12.2017\r\n
+comment1.params=clock\ residence
+comment1.target=Human(Clock,\ Residence)
+comment1.text=\r\n\ Ein\ Konstruktor\ f\u00FCr\ einen\ Menschen.\r\n
+comment10.params=target
+comment10.target=void\ walkTowards(greenfoot.Actor)
+comment10.text=\r\n\ F\u00FChrt\ eine\ Bewegung\ in\ Richtung\ eines\ Actors\ aus.\r\n\ Die\ Methode\ geh\u00F6rt\ eigentlich\ in\ die\ Klasse\ Lebewesen,\ \r\n\ bei\ mir\ hat\ es\ so\ aber\ nicht\ funktioniert.\r\n
+comment11.params=goal
+comment11.target=int\ timeToGoTo(greenfoot.Actor)
+comment11.text=\r\n\ Die\ Methode\ errechnet,\ wie\ lange\ es\ dauert\ zu\ einem\ bestimmten\ Actor\ zu\ gehen.\r\n\ Funktioniert\ nur\ bei\ SPEED\ \=\ 1.\r\n
+comment12.params=building
+comment12.target=boolean\ atBuilding(Buildings)
+comment12.text=\r\n\ \u00DCberpr\u00FCft\ ob\ der\ Mensch\ bei\ einem\ bestimmten\ Geb\u00E4ude\ angekommen\ ist.\r\n
+comment13.params=
+comment13.target=void\ time()
+comment13.text=\r\n\ Die\ Zeit\ in\ Minuten\ wird\ errechnet.\r\n
+comment2.params=
+comment2.target=void\ act()
+comment2.text=\r\n\ Der\ Mensch\ folgt\ seinem\ Tagesablauf.\r\n
+comment3.params=
+comment3.target=void\ work()
+comment3.text=\r\n\ Die\ Methode\ \u00FCberpr\u00FCft,\ ob\ ein\ Arbeitsplatz\ vorhanden\ ist,\ wenn\ nicht\ sucht\ sie\ einen.\r\n\ Sie\ \u00FCberpr\u00FCft,\ ob\ die\ Person\ bei\ der\ Arbeit\ ist\ und\ wenn\ ja\ wie\ lange\ schon\ und\ ob\ sie\ nach\ Hause\ gehen\ sollte.\r\n\ Und\ sorgt\ daf\u00FCr,\ dass\ der\ Mensch\ rechtzeitig\ zur\ Arbeit\ kommt.\r\n
+comment4.params=
+comment4.target=void\ shopping()
+comment4.text=\r\n\ Ist\ noch\ nicht\ implementiert.\r\n
+comment5.params=
+comment5.target=void\ goHome()
+comment5.text=\r\n\ Geht\ nach\ Hause,\ wenn\ goHome\ \=\ true\ ist.\r\n
+comment6.params=amount
+comment6.target=boolean\ pay(int)
+comment6.text=\r\n\ Der\ Mensch\ zahlt\ Geld\ oder\ bekommt\ welches.\r\n
+comment7.params=
+comment7.target=void\ findWorkplace()
+comment7.text=\r\n\ Es\ wird\ ein\ neuer\ Arbeitsplatz\ gesucht.\r\n
+comment8.params=
+comment8.target=void\ findNewHome()
+comment8.text=\r\n\ Es\ wird\ eine\ neues\ Zuhause\ gesucht.\r\n
+comment9.params=
+comment9.target=void\ loseHome()
+comment9.text=\r\n\ Der\ Mensch\ verliert\ sein\ Zuhause.\r\n
+numComments=14

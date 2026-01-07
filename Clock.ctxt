@@ -1,0 +1,25 @@
+#BlueJ class context
+comment0.target=Clock
+comment0.text=\r\n\ Die\ Uhr,\ die\ den\ Tagesablauf\ der\ Menschen\ bestimmt.\r\n\ \r\n\ @author\ Sven\ Farwig\ \r\n\ @version\ 12.12.2017\r\n
+comment1.params=stadt
+comment1.target=Clock(Stadt)
+comment1.text=\r\n\ Ein\ Konstruktor\ f\u00FCr\ die\ Uhr.\r\n
+comment2.params=
+comment2.target=void\ act()
+comment2.text=\ \r\n\ Die\ Zeit\ wird\ nach\ oben\ gez\u00E4hlt.\r\n
+comment3.params=
+comment3.target=void\ updateTime()
+comment3.text=\r\n\ Die\ Zeit\ wird\ auf\ den\ neuesten\ Stand\ gebracht.\r\n
+comment4.params=
+comment4.target=void\ updateWorld()
+comment4.text=\r\n\ Das\ Bild\ der\ Stadt\ wird\ der\ Zeit\ entsprechend\ ver\u00E4ndert.\r\n
+comment5.params=
+comment5.target=int\ getHours()
+comment5.text=\r\n\ Die\ Stundenzahl\ der\ Uhrzeit\ wird\ ausgegeben.\r\n
+comment6.params=
+comment6.target=int\ getMinutes()
+comment6.text=\r\n\ Die\ Minutenzahl\ wird\ ausgegeben.\r\n
+comment7.params=
+comment7.target=void\ showTime()
+comment7.text=\r\n\ Die\ Zeit\ wird\ in\ der\ Welt\ angezeigt.\r\n
+numComments=8

@@ -1,0 +1,17 @@
+#BlueJ class context
+comment0.target=Stadt
+comment0.text=\r\n\ Eine\ Stadt,\ in\ der\ viele\ Dinge\ passieren\ k\u00F6nnen.\r\n\ \r\n\ @author\ Sven\ Farwig\r\n\ @version\ 12.12.2017\r\n
+comment1.params=
+comment1.target=Stadt()
+comment1.text=\r\n\ Es\ werden\ einige\ Objekte\ erstellt.\r\n\ Der\ Hintergrund\ wird\ angepasst.\r\n
+comment2.params=
+comment2.target=void\ addResidence()
+comment3.params=owner
+comment3.target=void\ addFactory(Company)
+comment4.params=company
+comment4.target=void\ addCompany(Company)
+comment5.params=givenClock
+comment5.target=void\ giveClock(Clock)
+comment6.params=
+comment6.target=Clock\ getClock()
+numComments=7

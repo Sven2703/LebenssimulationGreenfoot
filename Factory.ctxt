@@ -1,0 +1,13 @@
+#BlueJ class context
+comment0.target=Factory
+comment0.text=\r\n\ In\ der\ Fabrik\ arbeiten\ die\ meisten\ Menschen\ und\ verdienen\ ihr\ Geld.\r\n\ \r\n\ @author\ (your\ name)\ \r\n\ @version\ (a\ version\ number\ or\ a\ date)\r\n
+comment1.params=clock\ ownedByCompany
+comment1.target=Factory(Clock,\ Company)
+comment1.text=\r\n\ Ein\ Konstruktor,\ bei\ dem\ die\ Fabrik\ von\ einer\ Firma\ besessen\ wird.\r\n
+comment2.params=clock\ ownedByHuman
+comment2.target=Factory(Clock,\ Human)
+comment2.text=\r\n\ Ein\ Konstruktor,\ bei\ dem\ die\ Fabrik\ von\ einem\ Menschen\ besessen\ wird.\r\n
+comment3.params=
+comment3.target=void\ act()
+comment3.text=\r\n\ Hier\ wird\ erstmal\ nichts\ passieren.\r\n
+numComments=4

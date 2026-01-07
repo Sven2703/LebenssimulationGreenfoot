@@ -1,0 +1,16 @@
+#BlueJ class context
+comment0.target=Lebewesen
+comment0.text=\r\n\ Eine\ abstrakte\ Klasse\ f\u00FCr\ alle\ bewegenden\ Klassen.\r\n\ Die\ Klasse\ ist\ zu\ Teilen\ aus\ dem\ Ameisenprojekt\ \u00FCbernommen.\r\n\ \r\n\ @author\ Sven\ Farwig\r\n\ @version\ 12.12.2017\r\n
+comment1.params=target
+comment1.target=void\ walkTowards(greenfoot.Actor)
+comment1.text=\r\n\ F\u00FChrt\ eine\ Bewegung\ in\ Richtung\ eines\ Actors\ aus.\r\n
+comment2.params=direction\ cells
+comment2.target=void\ move(int,\ int)
+comment2.text=\r\n\ Bewegung\ in\ eine\ der\ vier\ Richtungen\ mit\ Geschwindigkeitsbegrenzung.\r\n
+comment3.params=
+comment3.target=void\ walk()
+comment3.text=\r\n\ Bewegung\ wird\ ausgef\u00FChrt.\r\n\ Rotation\ wird\ in\ diesem\ Projekt\ nicht\ gebraucht.\r\n
+comment4.params=speed
+comment4.target=int\ capSpeed(int)
+comment4.text=\r\n\ Begrenzt\ eine\ Geschwindigkeit\ ggf.\ auf\ das\ Intervall\ [-SPEED\ ..\ SPEED].\r\n\ Aus\ dem\ Ameisenprojekt\ \u00FCbernommen.\r\n
+numComments=5

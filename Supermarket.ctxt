@@ -1,0 +1,7 @@
+#BlueJ class context
+comment0.target=Supermarket
+comment0.text=\r\n\ Der\ Supermarkt\ ist\ noch\ nicht\ implementiert,\ da\ das\ Geld\ noch\ nicht\ funktioniert.\r\n\ Sobald\ das\ Geld\ funktioniert\ (Menschen\ und\ Fabriken\ Geld\ verdienen\ k\u00F6nnen)\ \r\n\ soll\ der\ Supermarkt\ erst\ hinzugef\u00FCgt\ werden.\r\n\ \r\n\ @author\ Sven\ Farwig\r\n\ @version\ 12.12.2017\r\n
+comment1.params=
+comment1.target=void\ act()
+comment1.text=\r\n\ Act\ -\ do\ whatever\ the\ Supermarket\ wants\ to\ do.\ This\ method\ is\ called\ whenever\r\n\ the\ 'Act'\ or\ 'Run'\ button\ gets\ pressed\ in\ the\ environment.\r\n
+numComments=2

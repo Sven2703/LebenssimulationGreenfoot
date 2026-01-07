@@ -1,0 +1,18 @@
+#BlueJ class context
+comment0.target=Residence
+comment0.text=\r\n\ Im\ Wohnhaus\ leben\ Menschen,\ hier\ werden\ auch\ neu\ Menschen\ erschaffen.\r\n\ \r\n\ @author\ Sven\ Farwig\r\n\ @version\ 12.12.2017\r\n
+comment1.params=clock
+comment1.target=Residence(Clock)
+comment1.text=\r\n\ Ein\ Konstruktor,\ noch\ ohne\ Besitzer.\r\n
+comment2.params=
+comment2.target=void\ act()
+comment2.text=\r\n\ Falls\ das\ Haus\ noch\ nicht\ voll\ ist,\ ziehen\ neue\ Menschen\ in\ die\ Stadt.\r\n
+comment3.params=
+comment3.target=void\ firstTenants()
+comment4.params=mover
+comment4.target=boolean\ moveHouse(Human)
+comment4.text=\r\n\ Ein\ Mensch\ zieht\ in\ dieses\ Haus\ ein.\r\n
+comment5.params=
+comment5.target=void\ rent()
+comment5.text=\r\n\ Alle\ 30\ Tage\ m\u00FCssen\ die\ Bewohner\ Miete\ zahlen.\r\n
+numComments=6
